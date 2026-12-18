@@ -1,5 +1,7 @@
 # WorkableSpaces
 
+English · [Kurmancî](README.kmr.md)
+
 **WorkableSpaces** is an open-source list of the best workspaces worldwide, rated by key factors like coffee quality, noise levels, power outlets availability, and WiFi speed.
 
 ## Table of Contents
